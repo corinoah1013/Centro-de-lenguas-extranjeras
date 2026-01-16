@@ -1,0 +1,37 @@
+# Archivos de configuración sensibles
+config/config.php
+
+# Archivos temporales de PHP
+*.tmp
+*.log
+
+# Directorios de caché
+cache/
+tmp/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules (si se usa npm en el futuro)
+node_modules/
+package-lock.json
+
+# Archivos subidos por usuarios
+public/uploads/
+
+# Backups de base de datos
+*.sql.backup
+*.dump
